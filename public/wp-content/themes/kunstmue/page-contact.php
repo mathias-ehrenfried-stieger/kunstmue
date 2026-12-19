@@ -28,10 +28,12 @@
 
         <div class="contact-content">
         <h2>Booking</h2>
-            <p class="golden-text bigAndBold">BOOKING Phase: 15. Oktober - 15. Dezember 2025</p>
-            <p class="golden-text bigAndBold">Jetzt bewerben: booking@kunstmue.com</p>
+            <p class="golden-text bigAndBold">BOOKING Phase: Die booking Phase ist geschlossen.</p>
+            <!-- <p class="golden-text bigAndBold">Jetzt bewerben: booking@kunstmue.com</p>
             <p>Unbedingt Kontaktdaten und Hörbeispiele mitschicken!</p>
             <p>Booking Anfragen bitte ausschließlich über die Booking E-Mailadresse! Unbedingt Hörbeispiele inkludieren, Telefonnummer nicht vergessen! Anfragen via Facebook, Instagram etc. werden nicht berücksichtigt.</p>
+-->
+            <p>Da das Kunstmue Festival 2027 eine Pause einlegt, bleibt das Booking vorerst geschlossen. Wir bitten um Verständnis, dass wir aktuell keine Bewerbungen berücksichtigen werden.</p>
 
         </div>
         </div>
